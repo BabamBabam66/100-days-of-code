@@ -1,0 +1,32 @@
+# 100 Days of Code — UPES
+
+Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
+
+> **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
+> **Course Start Date:** 10 August 2026  
+> **Current Progress:** **Day 1 / 100** (2 problems completed)
+
+---
+
+## 📌 Challenge Structure
+
+* **Days 1 to 50:** 2 problems per day (Q1 to Q100)
+* **Days 51 to 100:** 1 problem per day (Q101 to Q150)
+* **Mid-Semester Break:** 05 October to 09 October 2026
+
+---
+
+## 📂 Progress & Schedule
+
+| Day | Date | Problems Solved | Topics / Concepts |
+| :---: | :---: | :--- | :--- |
+| **Day 01** | 10 Aug 2026 | `day1_q1.c`, `day1_q2.c` | Sum of two numbers, Basic arithmetic operations |
+
+---
+
+## 🛠️ How to Compile & Run
+
+```bash
+gcc day1_q1.c -o day1_q1.exe
+./day1_q1.exe
+```
